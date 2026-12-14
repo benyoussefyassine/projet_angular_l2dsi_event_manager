@@ -1,0 +1,26 @@
+<header class="en-tete">
+  <a routerLink="/evenements" class="logo">EventHub</a>
+
+  <nav>
+    <a routerLink="/evenements" routerLinkActive="actif">Événements</a>
+
+    @if (session.connecte()) {
+      <a routerLink="/mes-reservations" routerLinkActive="actif">
+        Mes réservations ({{ reservations.nombre() }})
+      </a>
+    }
+
+    @if (session.estOrganisateur()) {
+      <a routerLink="/organisateur/nouveau" routerLinkActive="actif">Nouvel événement</a>
+    }
+  </nav>
+
+  <div class="compte">
+    @if (session.utilisateur(); as u) {
+      <span>{{ u.nom }}</span>
+      <button type="button" (click)="deconnecter()">Déconnexion</button>
+    } @else {
+      <a routerLink="/connexion" routerLinkActive="actif">Connexion</a>
+    }
+  </div>
+</header>

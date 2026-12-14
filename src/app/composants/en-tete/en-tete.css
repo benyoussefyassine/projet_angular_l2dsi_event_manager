@@ -1,0 +1,13 @@
+.en-tete {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 24px;
+  background: #1e3a8a;
+  color: white;
+}
+.logo { font-weight: bold; font-size: 1.3rem; color: white; text-decoration: none; }
+nav { display: flex; gap: 16px; flex: 1; }
+a { color: #cbd5e1; text-decoration: none; }
+a.actif { color: white; border-bottom: 2px solid white; }
+.compte { display: flex; align-items: center; gap: 12px; }

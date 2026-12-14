@@ -7,7 +7,7 @@ export const EVENEMENTS_INITIAUX: Evenement[] = [
     description: 'Découvrez les bases de la programmation de microcontrôleurs avec Arduino.',
     categorie: 'atelier',
     club: 'Club Robotique',
-    date: new Date(2026, 11, 5, 14, 0), // mois 0-indexé : 11 = décembre
+    date: new Date(2027, 0, 5, 14, 0), // mois 0-indexé : 11 = décembre
     lieu: 'Salle B12',
     capacite: 20,
     placesReservees: 8,
@@ -19,7 +19,7 @@ export const EVENEMENTS_INITIAUX: Evenement[] = [
     description: 'Retour d’expérience de jeunes entrepreneurs tunisiens et conseils pratiques.',
     categorie: 'conference',
     club: 'Club Entrepreneuriat',
-    date: new Date(2026, 11, 10, 10, 0),
+    date: new Date(2027, 0, 10, 10, 0),
     lieu: 'Amphithéâtre A',
     capacite: 100,
     placesReservees: 62,
@@ -31,7 +31,7 @@ export const EVENEMENTS_INITIAUX: Evenement[] = [
     description: 'Tournoi de football à 7 entre les départements de l’institut.',
     categorie: 'competition',
     club: 'Club Sport',
-    date: new Date(2026, 11, 12, 9, 0),
+    date: new Date(2027, 0, 12, 9, 0),
     lieu: 'Stade de l’ISET',
     capacite: 40,
     placesReservees: 40, // COMPLET
@@ -43,7 +43,7 @@ export const EVENEMENTS_INITIAUX: Evenement[] = [
     description: 'Visite culturelle et déjeuner au bord de la mer.',
     categorie: 'sortie',
     club: 'Club Culturel',
-    date: new Date(2026, 11, 15, 8, 30),
+    date: new Date(2027, 0, 15, 8, 30),
     lieu: 'Départ : parking principal',
     capacite: 30,
     placesReservees: 29, // UNE SEULE PLACE
@@ -55,7 +55,7 @@ export const EVENEMENTS_INITIAUX: Evenement[] = [
     description: 'Construisez une application web complète en 24 heures, par équipes de 3.',
     categorie: 'competition',
     club: 'Club Informatique',
-    date: new Date(2026, 11, 19, 9, 0),
+    date: new Date(2027, 0, 19, 9, 0),
     lieu: 'Laboratoire informatique',
     capacite: 60,
     placesReservees: 35,

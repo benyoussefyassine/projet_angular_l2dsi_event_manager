@@ -1,0 +1,15 @@
+.carte {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.carte.termine { opacity: 0.5; filter: grayscale(1); }
+.mention { color: #dc2626; font-weight: bold; }
+.club { color: #64748b; margin: 0; }
+.prix { font-weight: bold; }
+h3 { margin: 4px 0; }
+a { color: #1e3a8a; text-decoration: none; }

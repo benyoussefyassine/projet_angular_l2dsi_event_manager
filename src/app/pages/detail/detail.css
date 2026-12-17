@@ -1,0 +1,13 @@
+.detail { background: white; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px; }
+.detail.termine { opacity: 0.6; }
+.mention { color: #dc2626; font-weight: bold; margin-left: 8px; }
+.club { color: #64748b; margin: 0 0 12px; }
+.infos { list-style: none; padding: 0; line-height: 1.8; }
+.barre { height: 14px; background: #e2e8f0; border-radius: 7px; overflow: hidden; }
+.remplissage { height: 100%; background: #2563eb; transition: width 0.3s; }
+.etat { font-weight: bold; }
+.inscrit { color: #059669; font-weight: bold; }
+.bouton {
+  display: inline-block; padding: 10px 20px; background: #1e3a8a;
+  color: white; border-radius: 6px; text-decoration: none;
+}

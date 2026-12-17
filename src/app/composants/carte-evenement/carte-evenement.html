@@ -4,6 +4,9 @@
   @if (termine()) {
     <span class="mention">Terminé</span>
   }
+  @if (!termine()) {
+  <p class="places">{{ placesRestantes() | etatPlaces }}</p>
+  }
 
   <h3>
     <a [routerLink]="['/evenements', evenement().id]">{{ evenement().titre }}</a>

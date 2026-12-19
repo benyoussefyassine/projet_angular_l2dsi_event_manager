@@ -1,1 +1,32 @@
-<p>connexion works!</p>
+<section class="connexion">
+  <h1>Connexion</h1>
+
+  <form [formGroup]="formulaire" (ngSubmit)="soumettre()" novalidate>
+    <label for="email">E-mail</label>
+    <input id="email" type="email" formControlName="email" />
+    @if (email.invalid && email.touched) {
+      <p class="erreur">
+        @if (email.hasError('required')) { L'e-mail est obligatoire. }
+        @else if (email.hasError('email')) { Format d'e-mail invalide. }
+      </p>
+    }
+
+    <label for="mdp">Mot de passe</label>
+    <input id="mdp" type="password" formControlName="motDePasse" />
+    @if (motDePasse.invalid && motDePasse.touched) {
+      <p class="erreur">Le mot de passe est obligatoire.</p>
+    }
+
+    @if (erreur()) {
+      <p class="erreur alerte">{{ erreur() }}</p>
+    }
+
+    <button type="submit">Se connecter</button>
+  </form>
+
+  <p class="demo">
+    Comptes de démonstration :<br />
+    etudiant@iset.tn / etudiant123<br />
+    club@iset.tn / club123
+  </p>
+</section>

@@ -10,9 +10,9 @@
     <p>{{ e.description }}</p>
 
     <ul class="infos">
-      <li>📅 {{ e.date | date: 'EEEE d MMMM y à HH:mm' }}</li>
-      <li>📍 {{ e.lieu }}</li>
-      <li>💰 {{ e.gratuit ? 'Gratuit' : 'Payant' }}</li>
+      <li> {{ e.date | date: 'EEEE d MMMM y à HH:mm' }}</li>
+      <li> {{ e.lieu }}</li>
+      <li> {{ e.gratuit ? 'Gratuit' : 'Payant' }}</li>
     </ul>
 
     <div class="barre" role="progressbar" [attr.aria-valuenow]="taux()" aria-valuemin="0" aria-valuemax="100">

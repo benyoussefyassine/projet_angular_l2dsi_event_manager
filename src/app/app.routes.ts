@@ -1,5 +1,7 @@
 import { Routes } from '@angular/router';
 import { Liste } from './pages/liste/liste';
+import { authGuard } from './guards/auth-guard-guard';
+import { organisateurGuard } from './guards/organisateur-guard-guard';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'evenements', pathMatch: 'full' },
@@ -11,17 +13,17 @@ export const routes: Routes = [
   {
     path: 'evenements/:id/reserver',
     loadComponent: () => import('./pages/reservation/reservation').then(m => m.Reservation),
-    // guard : étape 7
+    canActivate: [authGuard],
   },
   {
     path: 'mes-reservations',
     loadComponent: () => import('./pages/mes-reservations/mes-reservations').then(m => m.MesReservations),
-    // guard : étape 7
+    canActivate: [authGuard],
   },
   {
     path: 'organisateur/nouveau',
     loadComponent: () => import('./pages/nouvel-evenement/nouvel-evenement').then(m => m.NouvelEvenement),
-    // guards : étape 7
+    canActivate: [authGuard, organisateurGuard],
   },
   {
     path: 'connexion',

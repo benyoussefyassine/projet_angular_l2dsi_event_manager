@@ -2,7 +2,7 @@ import { Injectable, signal } from '@angular/core';
 import { Evenement } from '../modeles/evenement';
 import { EVENEMENTS_INITIAUX } from '../donnees/evenements';
 
-export type NouvelEvenement = Omit<Evenement, 'id' | 'placesReservees'>;
+export type DonneesEvenement = Omit<Evenement, 'id' | 'placesReservees'>;
 
 @Injectable({ providedIn: 'root' })
 export class Evenements {
@@ -13,7 +13,7 @@ export class Evenements {
     return this._liste().find(e => e.id === id);
   }
 
-  ajouter(donnees: NouvelEvenement): Evenement {
+  ajouter(donnees: DonneesEvenement): Evenement {
     const nouveau: Evenement = {
       ...donnees,
       id: Math.max(0, ...this._liste().map(e => e.id)) + 1,

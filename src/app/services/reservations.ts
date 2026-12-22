@@ -1,14 +1,34 @@
-import { computed, inject, Injectable, signal } from '@angular/core';
+import { computed, inject, Injectable, signal , effect } from '@angular/core';
 import { Reservation } from '../modeles/reservation';
 import { Evenements } from './evenements';
 import { Session } from './session';
+import { lire, ecrire } from './stockage';
+
+const CLE_RESERVATIONS = 'eventhub.reservations';
+
+type ReservationStockee = Omit<Reservation, 'dateReservation'> & { dateReservation: string };
+
+function chargerReservations(): Reservation[] {
+  const stockees = lire<ReservationStockee[]>(CLE_RESERVATIONS);
+  return stockees
+    ? stockees.map(r => ({ ...r, dateReservation: new Date(r.dateReservation) }))
+    : [];
+}
+
+
+
+
 
 @Injectable({ providedIn: 'root' })
 export class Reservations {
   private readonly evenements = inject(Evenements);
   private readonly session = inject(Session);
 
-  private readonly _toutes = signal<Reservation[]>([]);
+  private readonly _toutes = signal<Reservation[]>(chargerReservations());
+
+  constructor() {
+    effect(() => ecrire(CLE_RESERVATIONS, this._toutes()));
+  }
 
   readonly mesReservations = computed(() => {
     const utilisateur = this.session.utilisateur();

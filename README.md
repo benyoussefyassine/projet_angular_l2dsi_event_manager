@@ -23,15 +23,15 @@ Ensuite ouvrir http://localhost:4200
 
 | Exigence | État |
 |---|---|
-| EF-01 En-tête, pied de page, routes 
-| EF-02 Liste des événements 
-| EF-03 Recherche, filtre et tri 
-| EF-04 Page détail 
-| EF-05 Connexion et guards 
-| EF-06 Réservation 
-| EF-07 Mes réservations
-| EF-08 Créer un événement 
-| EF-09 Page 404 
+| EF-01 En-tête, pied de page, routes | ✅ |
+| EF-02 Liste des événements | ✅ |
+| EF-03 Recherche, filtre et tri | ✅ |
+| EF-04 Page détail | ✅ |
+| EF-05 Connexion et guards | ✅ |
+| EF-06 Réservation | ✅ |
+| EF-07 Mes réservations | ✅ |
+| EF-08 Créer un événement | ✅ |
+| EF-09 Page 404 | ✅ |
 
 ## Mes deux bonus
 

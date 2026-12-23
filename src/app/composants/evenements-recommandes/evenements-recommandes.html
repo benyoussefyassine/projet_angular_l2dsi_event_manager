@@ -1,0 +1,15 @@
+<section class="reco">
+  <h2>Événements recommandés</h2>
+
+  <ul>
+    @for (e of recommandes(); track e.id) {
+      <li>
+        <app-badge-categorie [categorie]="e.categorie" />
+        <a [routerLink]="['/evenements', e.id]">{{ e.titre }}</a>
+        <span class="date">{{ e.date | date: 'EEE d MMM y, HH:mm' }}</span>
+      </li>
+    } @empty {
+      <li class="vide">Aucune recommandation pour le moment.</li>
+    }
+  </ul>
+</section>

@@ -1,0 +1,6 @@
+.reco { margin-top: 24px; }
+ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; }
+a { color: #1e3a8a; font-weight: bold; text-decoration: none; }
+.date { color: #64748b; font-size: 0.85rem; }
+.vide { color: #64748b; }
